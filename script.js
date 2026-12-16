@@ -1,226 +1,40 @@
-/* ========================================
-   PREVIEWS DEL ÍNDICE
-======================================== */
-
-const projectRows =
-  document.querySelectorAll(
-    '.project-row[data-preview]'
-  );
-
-const previewPanel =
-  document.querySelector(
-    '.preview-panel'
-  );
-
-const previews =
-  document.querySelectorAll(
-    '.preview-placeholder'
-  );
-
-
-if (
-  previewPanel &&
-  projectRows.length > 0
-) {
-
-  projectRows.forEach((row) => {
-
-    row.addEventListener(
-      'mouseenter',
-      () => {
-
-        const previewId =
-          row.dataset.preview;
-
-
-        previews.forEach(
-          (preview) => {
-
-            const isActive =
-              preview.id === previewId;
-
-            preview.classList.toggle(
-              'is-active',
-              isActive
-            );
-
-          }
-        );
-
-
-        previewPanel.classList.add(
-          'is-visible'
-        );
-
-      }
-    );
-
-
-    row.addEventListener(
-      'mouseleave',
-      () => {
-
-        previewPanel.classList.remove(
-          'is-visible'
-        );
-
-      }
-    );
-
+// Shared navigation and audio controls. Media plays only after user action.
+document.querySelectorAll('.main-nav a').forEach(link => {
+  if (location.pathname === new URL(link.href).pathname) link.setAttribute('aria-current', 'page');
+});
+const tracks = [...document.querySelectorAll('.track-row audio')];
+const buttons = [...document.querySelectorAll('.track-play')];
+function syncButtons() {
+  buttons.forEach(button => {
+    const audio = document.getElementById(button.dataset.audio);
+    const playing = audio && !audio.paused && !audio.ended;
+    button.textContent = playing ? 'PAUSA' : 'PLAY';
+    button.setAttribute('aria-pressed', String(!!playing));
+    const title = button.closest('.track-row').querySelector('.track-title').textContent.trim();
+    button.setAttribute('aria-label', `${playing ? 'Pausar' : 'Reproducir'} ${title}`);
   });
-
 }
-
-
-/* ========================================
-   PLAYER DE MÚSICA
-======================================== */
-
-const playButtons =
-  document.querySelectorAll(
-    '.track-play'
-  );
-
-const audioTracks =
-  document.querySelectorAll(
-    '.track-row audio'
-  );
-
-
-function resetPlayers() {
-
-  playButtons.forEach(
-    (button) => {
-
-      button.textContent =
-        'PLAY';
-
+tracks.forEach(audio => {
+  audio.addEventListener('play', () => {
+    tracks.forEach(other => { if (other !== audio) other.pause(); });
+    syncButtons();
+  });
+  ['pause', 'ended'].forEach(event => audio.addEventListener(event, syncButtons));
+  audio.addEventListener('error', () => {
+    const row = audio.closest('.track-row');
+    if (!row.querySelector('.track-error')) {
+      const error = document.createElement('p');
+      error.className = 'track-error'; error.setAttribute('role', 'status');
+      error.textContent = 'No se pudo cargar el audio. Recarga la página para volver a intentarlo.';
+      row.append(error);
     }
-  );
-
-}
-
-
-function stopOtherTracks(
-  activeAudio
-) {
-
-  audioTracks.forEach(
-    (audio) => {
-
-      if (
-        audio !== activeAudio
-      ) {
-
-        audio.pause();
-
-        audio.currentTime = 0;
-
-      }
-
-    }
-  );
-
-}
-
-
-playButtons.forEach(
-  (button) => {
-
-    button.addEventListener(
-      'click',
-      () => {
-
-        const audioId =
-          button.dataset.audio;
-
-        const selectedAudio =
-          document.getElementById(
-            audioId
-          );
-
-
-        if (!selectedAudio) {
-          return;
-        }
-
-
-        /* ========================================
-           SI YA ESTÁ SONANDO
-        ========================================= */
-
-        if (
-          !selectedAudio.paused
-        ) {
-
-          selectedAudio.pause();
-
-          button.textContent =
-            'PLAY';
-
-          return;
-
-        }
-
-
-        /* ========================================
-           DETENER LAS DEMÁS
-        ========================================= */
-
-        stopOtherTracks(
-          selectedAudio
-        );
-
-        resetPlayers();
-
-
-        /* ========================================
-           REPRODUCIR
-        ========================================= */
-
-        selectedAudio
-          .play()
-          .then(() => {
-
-            button.textContent =
-              'PAUSE';
-
-          })
-          .catch(
-            (error) => {
-
-              console.error(
-                'No se pudo reproducir el audio:',
-                error
-              );
-
-            }
-          );
-
-      }
-    );
-
-  }
-);
-
-
-/* ========================================
-   CUANDO TERMINA UN TRACK
-======================================== */
-
-audioTracks.forEach(
-  (audio) => {
-
-    audio.addEventListener(
-      'ended',
-      () => {
-
-        audio.currentTime = 0;
-
-        resetPlayers();
-
-      }
-    );
-
-  }
-);
+    syncButtons();
+  });
+});
+buttons.forEach(button => button.addEventListener('click', async () => {
+  const audio = document.getElementById(button.dataset.audio);
+  if (!audio) return;
+  if (!audio.paused) { audio.pause(); return; }
+  try { await audio.play(); } catch { syncButtons(); }
+}));
+syncButtons();
