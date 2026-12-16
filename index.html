@@ -86,142 +86,67 @@
       </div>
     </section>
 
-    <section id="seleccion" class="editorial">
+    <section id="seleccion" class="archive-spread" aria-labelledby="archive-title">
       <div class="section-heading">
-        <h2>Una selección del archivo</h2>
+        <h2 id="archive-title">Una selección del archivo</h2>
         <span>001 — 004</span>
       </div>
-
-      <div class="editorial-grid">
-
-        <article class="feature feature-large">
-          <a
-            class="feature-image"
-            href="/archivo/grafica-01/"
-            aria-label="Abrir Gráfica 01"
-          >
-            <img
-              src="/grafica-01-mujer-tigre.jpeg"
-              alt="Mujer con tigre, ilustración de Amor Fundido"
-              loading="lazy"
-              decoding="async"
-            >
+      <div class="archive-composition">
+        <nav class="archive-contents" aria-label="Índice de entradas">
+          <p class="eyebrow">Contenido</p>
+          <a href="/archivo/trazo-tras-trazo-01/"><span class="contents-number">001</span><span>Trazo Tras Trazo 01</span></a>
+          <a href="/archivo/grafica-01/"><span class="contents-number">002</span><span>Gráfica 01</span></a>
+          <a href="/merch/tee-01/"><span class="contents-number">003</span><span>Tee 01</span></a>
+          <a href="/musica/1992/"><span class="contents-number">004</span><span>1992</span></a>
+        </nav>
+        <article class="archive-piece archive-piece-process">
+          <a class="archive-piece-link" href="/archivo/trazo-tras-trazo-01/">
+            <div class="archive-piece-media"><video src="/trazo-tras-trazo-01.mp4#t=0.1" muted playsinline preload="metadata" aria-label="Vista del proceso de dibujo"></video></div>
+            <div class="archive-piece-caption">
+              <span class="piece-number">001</span>
+              <h3>Trazo Tras Trazo 01</h3>
+              <span class="piece-arrow" aria-hidden="true">↗</span>
+              <span class="piece-kind">Proceso / video</span>
+            </div>
           </a>
-
-          <div class="feature-caption">
-            <span>002 / Ilustración / gráfica</span>
-            <span>Amor Fundido</span>
-          </div>
-
-          <h2>
-            <a href="/archivo/grafica-01/">
-              Gráfica 01 <span aria-hidden="true">↗</span>
-            </a>
-          </h2>
         </article>
-
-        <article class="feature feature-small">
-          <a
-            class="feature-image"
-            href="/musica/1992/"
-            aria-label="Abrir 1992"
-          >
-            <img
-              src="/1992-cover.jpg"
-              alt="Portada de 1992, Amor Fundido"
-              loading="lazy"
-              decoding="async"
-            >
+        <article class="archive-piece archive-piece-graphic">
+          <a class="archive-piece-link" href="/archivo/grafica-01/">
+            <div class="archive-piece-media"><img src="/grafica-01-mujer-tigre.jpeg" alt="Mujer con tigre, ilustración de Amor Fundido" loading="lazy" decoding="async"></div>
+            <div class="archive-piece-caption">
+              <span class="piece-number">002</span>
+              <h3>Gráfica 01</h3>
+              <span class="piece-arrow" aria-hidden="true">↗</span>
+              <span class="piece-kind">Ilustración / gráfica</span>
+            </div>
           </a>
-
-          <div class="feature-caption">
-            <span>004 / Música / EP · 4 tracks</span>
-            <span>Amor Fundido</span>
-          </div>
-
-          <h2>
-            <a href="/musica/1992/">
-              1992 <span aria-hidden="true">↗</span>
-            </a>
-          </h2>
         </article>
-
-        <aside class="editorial-note">
-          <span class="eyebrow">Amor Fundido</span>
-
-          <p>Viejas y nuevas formas de crear.</p>
-
-          <a class="text-link" href="/info/">
-            Conocer el proyecto ↗
+        <article class="archive-piece archive-piece-object">
+          <a class="archive-piece-link" href="/merch/tee-01/">
+            <div class="archive-piece-media"><img src="/merch-tee-01.png" alt="Playera blanca Nada Punto Com" loading="lazy" decoding="async"></div>
+            <div class="archive-piece-caption">
+              <span class="piece-number">003</span>
+              <h3>Tee 01</h3>
+              <span class="piece-arrow" aria-hidden="true">↗</span>
+              <span class="piece-kind">Objeto / playera</span>
+            </div>
           </a>
-        </aside>
-
-        <article class="feature feature-video">
-          <a
-            class="feature-image"
-            href="/archivo/trazo-tras-trazo-01/"
-            aria-label="Abrir Trazo Tras Trazo 01"
-          >
-            <video
-              src="/trazo-tras-trazo-01.mp4#t=0.1"
-              muted
-              playsinline
-              preload="metadata"
-              aria-label="Vista del proceso de dibujo"
-            ></video>
-
-            <span class="media-label">
-              Ver el proceso ↗
-            </span>
-          </a>
-
-          <div class="feature-caption">
-            <span>001 / Proceso / video</span>
-            <span>Amor Fundido</span>
-          </div>
-
-          <h2>
-            <a href="/archivo/trazo-tras-trazo-01/">
-              Trazo Tras Trazo 01
-              <span aria-hidden="true">↗</span>
-            </a>
-          </h2>
         </article>
-
-        <article class="feature feature-object">
-          <a
-            class="feature-image"
-            href="/merch/tee-01/"
-            aria-label="Abrir Tee 01"
-          >
-            <img
-              src="/merch-tee-01.png"
-              alt="Playera blanca Nada Punto Com"
-              loading="lazy"
-              decoding="async"
-            >
+        <article class="archive-piece archive-piece-music">
+          <a class="archive-piece-link" href="/musica/1992/">
+            <div class="archive-piece-media"><img src="/1992-cover.jpg" alt="Portada del EP 1992, Amor Fundido" loading="lazy" decoding="async"></div>
+            <div class="archive-piece-caption">
+              <span class="piece-number">004</span>
+              <h3>1992</h3>
+              <span class="piece-arrow" aria-hidden="true">↗</span>
+              <span class="piece-kind">Música / EP</span>
+            </div>
           </a>
-
-          <div class="feature-caption">
-            <span>003 / Objeto / playera</span>
-            <span>Amor Fundido</span>
-          </div>
-
-          <h2>
-            <a href="/merch/tee-01/">
-              Tee 01 <span aria-hidden="true">↗</span>
-            </a>
-          </h2>
         </article>
-
       </div>
-
       <div class="archive-end">
         <span>Dibujo, música, objetos y lo que venga.</span>
-
-        <a class="text-link" href="/archivo/">
-          Ver todo el archivo ↗
-        </a>
+        <a class="text-link" href="/archivo/">Ver todo el archivo ↗</a>
       </div>
     </section>
 
