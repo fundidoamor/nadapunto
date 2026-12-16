@@ -1,0 +1,186 @@
+[
+  {
+    "number": "005",
+    "slug": "amor-fundido-live-act",
+    "title": "Amor Fundido Live Act",
+    "kind": "Sesión / fotografía",
+    "description": "Fotografía de una sesión de Amor Fundido Live Act.",
+    "href": "/archivo/amor-fundido-live-act/",
+    "cover": "/assets/contenido/amor-fundido-live-act/foto-01.jpg",
+    "media": [
+      {
+        "type": "image",
+        "src": "/assets/contenido/amor-fundido-live-act/foto-01.jpg",
+        "source": "Contenido\\Amor fundido live act\\AMOR.jpg"
+      }
+    ]
+  },
+  {
+    "number": "006",
+    "slug": "drink-and-draw",
+    "title": "Drink and Draw",
+    "kind": "Encuentro / fotos y video",
+    "description": "El material de Drink and Draw, reunido en imágenes y video.",
+    "href": "/archivo/drink-and-draw/",
+    "cover": "/assets/contenido/drink-and-draw/foto-01.jpg",
+    "media": [
+      {
+        "type": "image",
+        "src": "/assets/contenido/drink-and-draw/foto-01.jpg",
+        "source": "Contenido\\Drink and Draw\\portada drink.jpeg"
+      },
+      {
+        "type": "video",
+        "src": "/assets/contenido/drink-and-draw/video-02.mp4",
+        "poster": "/assets/contenido/drink-and-draw/video-02.jpg",
+        "source": "Contenido\\Drink and Draw\\drinkndraw.mp4"
+      },
+      {
+        "type": "image",
+        "src": "/assets/contenido/drink-and-draw/foto-03.jpg",
+        "source": "Contenido\\Drink and Draw\\WhatsApp Image 2026-11-23 at 9.52.07 AM.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/contenido/drink-and-draw/foto-04.jpg",
+        "source": "Contenido\\Drink and Draw\\WhatsApp Image 2026-12-01 at 3.02.33 PM.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/contenido/drink-and-draw/foto-05.jpg",
+        "source": "Contenido\\Drink and Draw\\WhatsApp Image 2026-12-01 at 3.04.50 PM.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/contenido/drink-and-draw/foto-06.jpg",
+        "source": "Contenido\\Drink and Draw\\WhatsApp Image 2026-12-04 at 11.48.54 PM (1).jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/contenido/drink-and-draw/foto-07.jpg",
+        "source": "Contenido\\Drink and Draw\\WhatsApp Image 2026-12-04 at 11.48.54 PM.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/contenido/drink-and-draw/foto-08.jpg",
+        "source": "Contenido\\Drink and Draw\\WhatsApp Image 2026-12-04 at 11.48.55 PM (1).jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/contenido/drink-and-draw/foto-09.jpg",
+        "source": "Contenido\\Drink and Draw\\WhatsApp Image 2026-12-04 at 11.48.55 PM (2).jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/contenido/drink-and-draw/foto-10.jpg",
+        "source": "Contenido\\Drink and Draw\\WhatsApp Image 2026-12-04 at 11.48.55 PM (3).jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/contenido/drink-and-draw/foto-11.jpg",
+        "source": "Contenido\\Drink and Draw\\WhatsApp Image 2026-12-04 at 11.48.55 PM.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/contenido/drink-and-draw/foto-12.jpg",
+        "source": "Contenido\\Drink and Draw\\WhatsApp Image 2026-12-05 at 10.08.46 AM (1).jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/contenido/drink-and-draw/foto-13.jpg",
+        "source": "Contenido\\Drink and Draw\\WhatsApp Image 2026-12-05 at 10.08.46 AM.jpeg"
+      },
+      {
+        "type": "video",
+        "src": "/assets/contenido/drink-and-draw/video-14.mp4",
+        "poster": "/assets/contenido/drink-and-draw/video-14.jpg",
+        "source": "Contenido\\Drink and Draw\\WhatsApp Video 2026-12-05 at 12.03.06 AM.mp4"
+      }
+    ]
+  },
+  {
+    "number": "007",
+    "slug": "montana",
+    "title": "Montaña — Amor Fundido",
+    "kind": "Música / video oficial",
+    "description": "Montaña, una canción de Amor Fundido con su video oficial.",
+    "href": "/archivo/montana/",
+    "cover": "/assets/contenido/montana/video-01.jpg",
+    "media": [
+      {
+        "type": "video",
+        "src": "/assets/contenido/montana/video-01.mp4",
+        "poster": "/assets/contenido/montana/video-01.jpg",
+        "source": "Contenido\\montana amor fundido video of\\MONTANA.mp4"
+      }
+    ]
+  },
+  {
+    "number": "008",
+    "slug": "desperdiciada",
+    "title": "Desperdiciada",
+    "kind": "Beat / video",
+    "description": "Desperdiciada — beat de Amor Fundido.",
+    "href": "/archivo/desperdiciada/",
+    "cover": "/assets/contenido/desperdiciada/video-01.jpg",
+    "media": [
+      {
+        "type": "video",
+        "src": "/assets/contenido/desperdiciada/video-01.mp4",
+        "poster": "/assets/contenido/desperdiciada/video-01.jpg",
+        "source": "Contenido\\videos beats\\DESPERDICIADA.mp4"
+      }
+    ]
+  },
+  {
+    "number": "009",
+    "slug": "es-extrano",
+    "title": "Es extraño",
+    "kind": "Beat / video",
+    "description": "Es extraño — beat de Amor Fundido.",
+    "href": "/archivo/es-extrano/",
+    "cover": "/assets/contenido/es-extrano/video-01.jpg",
+    "media": [
+      {
+        "type": "video",
+        "src": "/assets/contenido/es-extrano/video-01.mp4",
+        "poster": "/assets/contenido/es-extrano/video-01.jpg",
+        "source": "Contenido\\videos beats\\ES EXTRAÑO.mp4"
+      }
+    ]
+  },
+  {
+    "number": "010",
+    "slug": "af-sgg-yt",
+    "title": "AF SGG YT",
+    "kind": "Visual audio reactivo",
+    "description": "Visual audio reactivo de Amor Fundido.",
+    "href": "/archivo/af-sgg-yt/",
+    "cover": "/assets/contenido/af-sgg-yt/video-01.jpg",
+    "media": [
+      {
+        "type": "video",
+        "src": "/assets/contenido/af-sgg-yt/video-01.mp4",
+        "poster": "/assets/contenido/af-sgg-yt/video-01.jpg",
+        "source": "Contenido\\Visuales audio reactivos\\af sgg yt.mp4"
+      }
+    ]
+  },
+  {
+    "number": "011",
+    "slug": "wotws",
+    "title": "Amor Fundido — WOTWS",
+    "kind": "Visual audio reactivo",
+    "description": "WOTWS — visual audio reactivo de Amor Fundido.",
+    "href": "/archivo/wotws/",
+    "cover": "/assets/contenido/wotws/video-01.jpg",
+    "media": [
+      {
+        "type": "video",
+        "src": "/assets/contenido/wotws/video-01.mp4",
+        "poster": "/assets/contenido/wotws/video-01.jpg",
+        "source": "Contenido\\Visuales audio reactivos\\AMOR FUNDIDO -WOTWS.mp4"
+      }
+    ]
+  }
+]
